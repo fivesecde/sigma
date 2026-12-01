@@ -4164,3 +4164,17 @@ https://symantec-enterprise-blogs.security.com/threat-intelligence/harvester-new
 https://www.sans.org/blog/defending-against-scattered-spider-and-the-com-with-cybercrime-intelligence/
 https://www.spamhaus.org/reputation-statistics/cctlds/domains/
 https://web.archive.org/web/20230329170326/https://blog.menasec.net/2019/02/threat-hunting-21-procdump-or-taskmgr.html
+https://www.trendmicro.com/en_us/research/25/c/socgholishs-intrusion-techniques-facilitate-distribution-of-rans.html
+https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-r2-and-2008/dd364427(v=ws.10)
+https://taggart-tech.com/evildeno/
+https://docs.github.com/en/enterprise-cloud@latest/code-security/secret-scanning/push-protection-for-repositories-and-organizations
+https://securelist.com/apt41-in-africa/116986/
+https://learn.microsoft.com/en-us/entra/architecture/security-operations-applications#application-credentials
+https://manpages.debian.org/unstable/ecasound/ecasound.1.en.html
+https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4771
+https://web.archive.org/web/20220205033028/https://twitter.com/PythonResponder/status/1385064506049630211
+https://cert.gov.ua/article/6277849
+https://learn.microsoft.com/en-us/entra/architecture/security-operations-privileged-accounts#assignment-and-elevation
+https://learn.microsoft.com/en-us/visualstudio/debugger/debug-using-the-just-in-time-debugger?view=vs-2019
+https://man7.org/linux/man-pages/man1/dmesg.1.html
+https://www.fortalicesolutions.com/posts/hiding-behind-the-front-door-with-azure-domain-fronting
